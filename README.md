@@ -1,6 +1,6 @@
 # Control_Stock
 
-# 📦 Sistema de Control de Stock y Proveedores (Refactorización & Reingeniería)
+## 📦 Sistema de Control de Stock (Refactorización & Reingeniería)
 
 > Proyecto de reingeniería sobre un sistema de gestión de stock, proveedores y ventas. El objetivo principal fue migrar de una arquitectura acoplada a un modelo mantenible utilizando **MVC + DAO**.
 
