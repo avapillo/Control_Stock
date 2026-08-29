@@ -38,7 +38,7 @@ El foco de esta versión radica en la **reestructuración del código legado** p
 ### 🔴 Estructura Anterior (Sistema Legado)
 En la versión inicial, la lógica del sistema estaba concentrada en pocos paquetes donde se mezclaban clases de entidad, utilidades y consultas SQL.
 
-![Estructura Anterior](/home/milton/Imágenes/CapProyecto/estructura_anterior.png)
+![Estructura Anterior](https://github.com/avapillo/Control_Stock/blob/3ae99303435cd378d0d4b2de486fbd31c4c77560/estructura_anterior.png)
 
 * **Problemas identificados:**
   * **Acoplamiento:** La interfaz gráfica (`Vista`) manejaba directamente los eventos, validaciones y llamadas a la base de datos.
