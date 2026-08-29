@@ -24,29 +24,29 @@ El foco de esta versión radica en la **reestructuración del código legado** p
 ---
 
 ## 🛠️ Tecnologías Utilizadas
-* **Lenguaje:** Java 17+
+* **Lenguaje:** Java 21
 * **Interfaz Gráfica:** Java Swing (Diseño visual en NetBeans)
 * **Base de Datos:** MySQL
 * **Persistencia:** JDBC (Java Database Connectivity)
 * **Patrones de Diseño:** MVC (Modelo-Vista-Controlador) y DAO (Data Access Object)
-* **Herramientas de Desarrollo:** VS Code / NetBeans, Git, GitHub
+* **Herramientas de Desarrollo:** Intellij IDEA / NetBeans, Git, GitHub
 
 ---
 
-## 📐 Estructura del Proyecto: Antes vs. Ahora
+## Estructura del Proyecto: Antes vs. Ahora
 
 ### 🔴 Estructura Anterior (Sistema Legado)
 En la versión inicial, la lógica del sistema estaba concentrada en pocos paquetes donde se mezclaban clases de entidad, utilidades y consultas SQL.
 
-![Estructura Anterior](./docs/estructura_anterior.png)
+![Estructura Anterior](/home/milton/Imágenes/CapProyecto/estructura_anterior.png)
 
 * **Problemas identificados:**
-  * **Acoplamiento Fuerte:** La interfaz gráfica (`Vista`) manejaba directamente los eventos, validaciones y llamadas a la base de datos.
+  * **Acoplamiento:** La interfaz gráfica (`Vista`) manejaba directamente los eventos, validaciones y llamadas a la base de datos.
   * **Mezcla de Responsabilidades:** Clases dentro de un paquete `Logica` genérico combinaban la conexión, controladores y modelos.
 
 ---
 
-### 🟢 Estructura Actual (Refactorizada)
+### Estructura Actual (Refactorizada)
 Se aplicó una arquitectura por capas donde cada paquete tiene una responsabilidad única y delimitada:
 
 ![Estructura Actual](./docs/estructura_actual.png)
